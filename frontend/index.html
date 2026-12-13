@@ -1,0 +1,288 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="MIRROR AI by Annex Sim">
+
+    <title>MIRROR AI | Annex Sim</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+
+        <div class="brand">
+            <h1>ANNEX<span>SIM</span></h1>
+            <p>ARTIFICIAL INTELLIGENCE</p>
+        </div>
+
+        <div class="navigation">
+
+            <p class="nav-heading">WORKSPACE</p>
+
+            <button class="nav-item active" data-page="dashboard">
+                <span>01</span> Overview
+            </button>
+
+            <button class="nav-item" data-page="face">
+                <span>02</span> Face Studio
+            </button>
+
+            <button class="nav-item" data-page="voice">
+                <span>03</span> Voice Studio
+            </button>
+
+            <button class="nav-item" data-page="about">
+                <span>04</span> About
+            </button>
+
+        </div>
+
+        <div class="system-status">
+            <div class="status-indicator"></div>
+            <span>SYSTEM ONLINE</span>
+            <p>MIRROR AI v1.0.0</p>
+        </div>
+
+    </aside>
+
+
+    <main class="main">
+
+        <header class="topbar">
+
+            <div>
+                <p class="breadcrumb">ANNEX SIM / <span id="current-section">OVERVIEW</span></p>
+                <h2 id="page-heading">Overview</h2>
+            </div>
+
+            <div class="user-profile">AS</div>
+
+        </header>
+
+
+        <!-- DASHBOARD -->
+
+        <section class="page" id="dashboard">
+
+            <div class="hero">
+
+                <p class="eyebrow">ANNEX SIM PRESENTS</p>
+
+                <h1>
+                    Digital Identity.<br>
+                    <span>Reimagined.</span>
+                </h1>
+
+                <p class="hero-description">
+                    An experimental AI platform for portrait
+                    transformation and synthetic speech.
+                </p>
+
+                <button class="primary-button" data-open="face">
+                    Explore MIRROR AI →
+                </button>
+
+                <div class="hero-version">MIRROR / 001</div>
+
+            </div>
+
+
+            <div class="section-heading">
+                <h3>APPLICATION MODULES</h3>
+                <span>02 MODULES</span>
+            </div>
+
+
+            <div class="module-grid">
+
+                <article class="module-card" data-open="face">
+
+                    <span class="module-number">01 / IMAGE</span>
+
+                    <h3>Face Studio</h3>
+
+                    <p>
+                        Transform portraits with digital
+                        image processing.
+                    </p>
+
+                    <span class="module-link">OPEN MODULE →</span>
+
+                </article>
+
+
+                <article class="module-card" data-open="voice">
+
+                    <span class="module-number">02 / AUDIO</span>
+
+                    <h3>Voice Studio</h3>
+
+                    <p>
+                        Generate synthetic speech
+                        and explore audio technology.
+                    </p>
+
+                    <span class="module-link">OPEN MODULE →</span>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- FACE STUDIO -->
+
+        <section class="page hidden" id="face">
+
+            <div class="section-heading">
+                <h3>FACE STUDIO</h3>
+                <span>IMAGE PROCESSING</span>
+            </div>
+
+            <div class="studio-grid">
+
+                <div class="studio-card">
+
+                    <p class="module-number">IMAGE INPUT / 001</p>
+
+                    <h3>Portrait Processing</h3>
+
+                    <p class="description">
+                        Upload an image you have permission to edit.
+                    </p>
+
+                    <input
+                        type="file"
+                        id="image-input"
+                        accept="image/png,image/jpeg,image/webp"
+                    >
+
+                    <label class="consent">
+                        <input type="checkbox" id="image-consent">
+                        I have permission to use this image.
+                    </label>
+
+                    <button class="primary-button" id="process-image">
+                        Process Portrait →
+                    </button>
+
+                    <p id="face-status" class="status-message"></p>
+
+                </div>
+
+
+                <div class="studio-card">
+
+                    <p class="module-number">IMAGE OUTPUT / 002</p>
+
+                    <h3>Preview</h3>
+
+                    <div id="image-preview" class="preview-area">
+                        <p>Your processed portrait will appear here.</p>
+                    </div>
+
+                    <p class="ai-label">AI-EDITED MEDIA</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- VOICE STUDIO -->
+
+        <section class="page hidden" id="voice">
+
+            <div class="section-heading">
+                <h3>VOICE STUDIO</h3>
+                <span>SYNTHETIC AUDIO</span>
+            </div>
+
+            <div class="studio-card voice-card">
+
+                <p class="module-number">AUDIO GENERATION / 001</p>
+
+                <h3>Speech Generator</h3>
+
+                <p class="description">
+                    Generate synthetic speech from text
+                    using your browser's available voices.
+                </p>
+
+                <textarea
+                    id="voice-text"
+                    placeholder="Enter your text here..."
+                ></textarea>
+
+                <label for="voice-select">SELECT VOICE</label>
+
+                <select id="voice-select"></select>
+
+                <div class="button-row">
+
+                    <button class="primary-button" id="generate-voice">
+                        Generate Speech →
+                    </button>
+
+                    <button class="secondary-button" id="stop-voice">
+                        Stop
+                    </button>
+
+                </div>
+
+                <p class="ai-label">SYNTHETIC AUDIO</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT -->
+
+        <section class="page hidden" id="about">
+
+            <div class="studio-card about-card">
+
+                <p class="module-number">ABOUT / 001</p>
+
+                <h3>MIRROR AI</h3>
+
+                <p class="description">
+                    MIRROR AI is an experimental artificial
+                    intelligence platform developed under
+                    Annex Sim.
+                </p>
+
+                <p class="description">
+                    Our project explores digital identity,
+                    synthetic media and responsible AI.
+                </p>
+
+                <div class="about-footer">
+                    DEVELOPED BY ANNEX SIM
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer>
+            ANNEX SIM © 2026 — MIRROR AI
+            <span>EXPERIMENTAL SOFTWARE</span>
+        </footer>
+
+    </main>
+
+    <script src="/js/app.js"></script>
+
+</body>
+</html>
